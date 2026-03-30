@@ -1,0 +1,4 @@
+1. select pseudonim, tytul, ranking, klasa from zawodnicy where ranking > 2787 order by ranking DESC;
+2. SELECT pseudonim, klasa FROM zawodnicy ORDER BY RAND() LIMIT 2;
+3. Update zawodnicy set klasa = '5a' where klasa = '4a';
+4. select pseudonim, data_zdobycia, DATEDIFF(Curdate(), data_zdobycia) as dni from zawodnicy;
